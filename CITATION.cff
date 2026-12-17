@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the method and skills in this repository as Acosta, E. (2026). The associated publication is joint work with A. Schönle and A.-M. Waldvogel; cite the original sequencing study by Mohamed et al. (2025) for the data."
+type: software
+title: "Metagenomic-Metatranscriptomic-Networks"
+date-released: 2026-12-17
+url: "https://github.com/Eddtylerr/Metagenomic-Metatranscriptomic-Networks"
+repository-code: "https://github.com/Eddtylerr/Metagenomic-Metatranscriptomic-Networks"
+authors:
+  - family-names: Acosta
+    given-names: Eduardo
+    affiliation: Technical University of Munich, Global Change Limnology
+references:
+  - type: article
+    title: "Integrating multi-omics networks with genome-resolved data in an aerobic granular sludge plant"
+    authors:
+      - family-names: Acosta
+        given-names: Eduardo
+      - family-names: Schönle
+        given-names: A.
+      - family-names: Waldvogel
+        given-names: A.-M.
+    year: 2026
+    notes: "Associated publication (in preparation); this repository is its companion analysis."
+keywords:
+  - aerobic granular sludge
+  - microbial networks
+  - metagenomics
+  - metatranscriptomics
+  - SparCC
+  - SPIEC-EASI
