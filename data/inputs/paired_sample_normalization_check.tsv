@@ -1,0 +1,10 @@
+condition	replicate	metagenome_sample	metatranscriptome_sample	metagenome_sample_present_in_dna_layers	metatranscriptome_sample_present_in_rna_layer	paired_layers_available
+Influent	R1	AGS_G_IN_R1	AGS_T_IN_R1	TRUE	TRUE	TRUE
+Influent	R2	AGS_G_IN_R2	AGS_T_IN_R2	TRUE	TRUE	TRUE
+Influent	R3	AGS_G_IN_R3	AGS_T_IN_R3	TRUE	TRUE	TRUE
+Effluent	R1	AGS_G_EF_R1	AGS_T_EF_R1	TRUE	TRUE	TRUE
+Effluent	R2	AGS_G_EF_R2	AGS_T_EF_R2	TRUE	TRUE	TRUE
+Effluent	R3	AGS_G_EF_R3	AGS_T_EF_R3	TRUE	TRUE	TRUE
+Excess sludge	R1	AGS_G_ES_R1	AGS_T_ES_R1	FALSE	FALSE	FALSE
+Excess sludge	R2	AGS_G_ES_R2	AGS_T_ES_R2	FALSE	FALSE	FALSE
+Excess sludge	R3	AGS_G_ES_R3	AGS_T_ES_R3	FALSE	FALSE	FALSE

@@ -1,0 +1,15 @@
+network	metric	observed	null_mean	null_sd	z	empirical_p_two_sided
+effluent__complete_integrated_with_virus	density	0.334992914149325	0.334992914149325	0		1
+influent__complete_integrated_with_virus	density	0.376795796299402	0.376795796299402	0		1
+effluent__complete_integrated_with_virus	modularity	0.42850606712215	0.0691972144130216	0.00164960881102873	217.814581437072	0.002
+influent__complete_integrated_with_virus	modularity	0.377618962865308	0.0706908841613158	0.00181481718831778	169.123414016425	0.002
+effluent__complete_integrated_with_virus	modules	3	5.39339339339339	0.631818633761567	-3.78810194176166	0.002
+influent__complete_integrated_with_virus	modules	3	5.06706706706707	0.6366452236435	-3.246811552653	0.004
+effluent__complete_integrated_with_virus	assortativity_node_class	0.0524453118638553	0.00220577747355681	0.00396421275187057	12.6732689527302	0.002
+influent__complete_integrated_with_virus	assortativity_node_class	0.0320516619425354	-0.00908725340145887	0.00401710872005677	10.2409265496337	0.002
+effluent__complete_integrated_with_virus	positive_percent	84.0022265516282	84.0022265516282	0		1
+influent__complete_integrated_with_virus	positive_percent	78.5179141013278	78.5179141013278	0		1
+effluent__complete_integrated_with_virus	mean_degree	109.542682926829	109.542682926829	0		1
+influent__complete_integrated_with_virus	mean_degree	100.60447761194	100.60447761194	0		1
+effluent__complete_integrated_with_virus	max_betweenness	0.269998911973896	0.00915220516356554	0.00123620187814722	211.006560838816	0.002
+influent__complete_integrated_with_virus	max_betweenness	0.230080202100252	0.00751811566816133	0.000680872981941565	326.877541531221	0.002

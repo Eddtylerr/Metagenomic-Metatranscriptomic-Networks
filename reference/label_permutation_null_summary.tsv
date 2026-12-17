@@ -1,0 +1,5 @@
+network	metric	observed	null_mean	null_sd	z	empirical_p_two_sided
+effluent__complete_integrated_with_virus	max_module_class_fraction	0.817647058823529	0.762824681298946	0.0370879924761211	1.47817053079593	0.206
+influent__complete_integrated_with_virus	max_module_class_fraction	0.758928571428571	0.838179065765273	0.126877027892072	-0.624624454508154	0.96
+effluent__complete_integrated_with_virus	mean_module_class_fraction	0.70171568627451	0.716606833549236	0.021010570161979	-0.708745510470388	0.474
+influent__complete_integrated_with_virus	mean_module_class_fraction	0.700795361247947	0.692904059642565	0.0636696121055289	0.123941411678503	0.842

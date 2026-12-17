@@ -1,0 +1,7 @@
+condition	replicate	metagenome_sample	metatranscriptome_sample	use_for_balanced_illumina_network	note
+Influent	R1	AGS_G_IN_R1	AGS_T_IN_R1	yes	paired Illumina DNA/RNA replicate
+Influent	R2	AGS_G_IN_R2	AGS_T_IN_R2	yes	paired Illumina DNA/RNA replicate
+Influent	R3	AGS_G_IN_R3	AGS_T_IN_R3	yes	paired Illumina DNA/RNA replicate
+Effluent	R1	AGS_G_EF_R1	AGS_T_EF_R1	yes	paired Illumina DNA/RNA replicate
+Effluent	R2	AGS_G_EF_R2	AGS_T_EF_R2	yes	paired Illumina DNA/RNA replicate
+Effluent	R3	AGS_G_EF_R3	AGS_T_EF_R3	yes	paired Illumina DNA/RNA replicate

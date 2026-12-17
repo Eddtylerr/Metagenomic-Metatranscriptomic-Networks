@@ -1,0 +1,8 @@
+Condition	Module	Vertices	Internal edges	Positive internal edges	Negative internal edges	Dominant node classes
+Effluent	M1	128	5139	5139	0	bacteria:88;marker_DNA:23;marker_RNA:9;virus:7;archaea:1
+Effluent	M2	30	336	336	0	marker_RNA:18;bacteria:8;marker_DNA:3;virus:1
+Effluent	M3	170	12117	9266	2851	bacteria:139;marker_DNA:12;virus:11;marker_RNA:7;archaea:1
+Influent	M1	146	9798	6908	2890	bacteria:92;marker_DNA:35;marker_RNA:13;virus:5;archaea:1
+Influent	M2	113	3458	3458	0	bacteria:86;marker_RNA:15;virus:8;archaea:2;marker_DNA:2
+Influent	M3	6	14	14	0	bacteria:4;marker_RNA:2
+Influent	M4	3	3	3	0	marker_RNA:2;bacteria:1

@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1348.7991"
+   height="1355.5713"
+   viewBox="0 0 1348.7991 1355.5713"
+   version="1.1"
+   id="svg21"
+   sodipodi:docname="Figure_03_Influent_viral_alluvial.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs21" />
+  <sodipodi:namedview
+     id="namedview21"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.45536937"
+     inkscape:cx="691.74613"
+     inkscape:cy="821.31128"
+     inkscape:window-width="1487"
+     inkscape:window-height="1089"
+     inkscape:window-x="100"
+     inkscape:window-y="43"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg21" />
+  <rect
+     width="100.06767%"
+     height="100%"
+     fill="#ffffff"
+     id="rect1"
+     x="-2.1960192"
+     y="-4.3920388"
+     style="stroke-width:1.00034" />
+  <text
+     x="162.52048"
+     y="83.607964"
+     text-anchor="middle"
+     font-family="Arial, sans-serif"
+     font-size="20px"
+     font-weight="bold"
+     fill="#111827"
+     id="text2">Major viral group</text>
+  <text
+     x="1094.5205"
+     y="83.607964"
+     text-anchor="middle"
+     font-family="Arial, sans-serif"
+     font-size="20px"
+     font-weight="bold"
+     fill="#111827"
+     id="text3">Associated major group</text>
+  <path
+     d="m 184.52048,125.60796 c 426.24,0 461.76,0 888.00002,0 v 200.07 c -426.24002,0 -461.76002,0 -888.00002,0 z"
+     fill="#c49a6c"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path3" />
+  <path
+     d="m 184.52048,325.67796 c 426.24,0 461.76,20 888.00002,20 v 183.95 c -426.24002,0 -461.76002,-20 -888.00002,-20 z"
+     fill="#d2b48c"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path4" />
+  <path
+     d="m 184.52048,509.62796 c 426.24,0 461.76,40 888.00002,40 v 217.03 c -426.24002,0 -461.76002,-40 -888.00002,-40 z"
+     fill="#e0c9a6"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path5" />
+  <path
+     d="m 184.52048,726.65796 c 426.24,0 461.76,60 888.00002,60 v 46.62 c -426.24002,0 -461.76002,-60 -888.00002,-60 z"
+     fill="#b8865b"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path6" />
+  <path
+     d="m 184.52048,773.27796 c 426.24,0 461.76,80 888.00002,80 v 12.72 c -426.24002,0 -461.76002,-80 -888.00002,-80 z"
+     fill="#ead8bd"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path7" />
+  <path
+     d="m 184.52048,785.99796 c 426.24,0 461.76,100 888.00002,100 v 117.82994 c -426.24002,0 -461.76002,-99.99994 -888.00002,-99.99994 z"
+     fill="#f2e7d5"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path8" />
+  <path
+     d="m 184.52048,903.82796 c 426.24,0 461.76,119.99994 888.00002,119.99994 v 16.96 c -426.24002,0 -461.76002,-119.99994 -888.00002,-119.99994 z"
+     fill="#56b4e9"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path9" />
+  <path
+     d="m 184.52048,920.78796 c 426.24,0 461.76,139.99994 888.00002,139.99994 v 157.68 c -426.24002,0 -461.76002,-140 -888.00002,-140 z"
+     fill="#0072b2"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path10" />
+  <path
+     d="m 184.52048,1078.4679 c 426.24,0 461.76,160 888.00002,160 v 77.14 c -426.24002,0 -461.76002,-160 -888.00002,-160 z"
+     fill="#d55e00"
+     fill-opacity="0.58"
+     stroke="none"
+     id="path11" />
+  <rect
+     x="162.52048"
+     y="125.60796"
+     width="22"
+     height="1030"
+     fill="#111111"
+     stroke="#000000"
+     id="rect11" />
+  <text
+     x="148.52048"
+     y="645.60797"
+     text-anchor="end"
+     font-family="Arial, sans-serif"
+     font-size="18px"
+     font-weight="bold"
+     fill="#111827"
+     id="text11">Caudoviricetes</text>
+  <rect
+     x="1072.5205"
+     y="125.60796"
+     width="22"
+     height="200.07001"
+     fill="#c49a6c"
+     stroke="#374151"
+     id="rect12" />
+  <text
+     x="1108.5205"
+     y="231.63795"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text12">Pseudomonadota (236)</text>
+  <rect
+     x="1072.5205"
+     y="345.67798"
+     width="22"
+     height="183.96001"
+     fill="#d2b48c"
+     stroke="#374151"
+     id="rect13" />
+  <text
+     x="1108.5205"
+     y="443.65796"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text13">Bacteroidota (217)</text>
+  <rect
+     x="1072.5205"
+     y="549.62799"
+     width="22"
+     height="217.02"
+     fill="#e0c9a6"
+     stroke="#374151"
+     id="rect14" />
+  <text
+     x="1108.5205"
+     y="664.138"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text14">Firmicutes (256)</text>
+  <rect
+     x="1072.5205"
+     y="786.65796"
+     width="22"
+     height="46.630001"
+     fill="#b8865b"
+     stroke="#374151"
+     id="rect15" />
+  <text
+     x="1108.5205"
+     y="815.96796"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text15">Actinomycetota (55)</text>
+  <rect
+     x="1072.5205"
+     y="853.27795"
+     width="22"
+     height="12.72"
+     fill="#ead8bd"
+     stroke="#374151"
+     id="rect16" />
+  <text
+     x="1108.5205"
+     y="865.638"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text16">Verrucomicrobiota (15)</text>
+  <rect
+     x="1072.5205"
+     y="885.99799"
+     width="22"
+     height="117.84"
+     fill="#f2e7d5"
+     stroke="#374151"
+     id="rect17" />
+  <text
+     x="1108.5205"
+     y="950.90796"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text17">Other bacterial phyla (139)</text>
+  <rect
+     x="1072.5205"
+     y="1023.8279"
+     width="22"
+     height="16.950001"
+     fill="#56b4e9"
+     stroke="#374151"
+     id="rect18" />
+  <text
+     x="1108.5205"
+     y="1038.308"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text18">Archaea (20)</text>
+  <rect
+     x="1072.5205"
+     y="1060.7881"
+     width="22"
+     height="157.67999"
+     fill="#0072b2"
+     stroke="#374151"
+     id="rect19" />
+  <text
+     x="1108.5205"
+     y="1145.6281"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text19">Functional marker DNA (186)</text>
+  <rect
+     x="1072.5205"
+     y="1238.468"
+     width="22"
+     height="77.139999"
+     fill="#d55e00"
+     stroke="#374151"
+     id="rect20" />
+  <text
+     x="1108.5205"
+     y="1283.0381"
+     text-anchor="start"
+     font-family="Arial, sans-serif"
+     font-size="17px"
+     font-weight="normal"
+     fill="#111827"
+     id="text20">Functional marker RNA (91)</text>
+</svg>

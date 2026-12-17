@@ -1,0 +1,6 @@
+input_file	output_stem	layer	raw_samples	raw_features	retained_features	removed_features	raw_data_type_guess	normalization_method	clr_pseudocount_mode	min_prevalence
+taxa_abundance.tsv	taxa	taxa_DNA	6	636	506	130	counts_or_cpm_mixed	CPM_relative_abundance	half_min_positive	2
+expanded_taxa_bacteria_fungi_protists_abundance.tsv	expanded_taxa_bacteria_fungi_protists	taxa_DNA	6	640	510	130	counts_or_cpm_mixed	CPM_relative_abundance	half_min_positive	2
+expanded_taxa_bacteria_fungi_protists_virus_abundance.tsv	expanded_taxa_with_virus	taxa_DNA_virus	6	724	589	135	counts_or_cpm_mixed	CPM_relative_abundance	half_min_positive	2
+marker_dna_abundance.tsv	marker_dna	marker_DNA	6	38	38	0	cpm	CPM_no_feature_length_available	half_min_positive	2
+marker_rna_expression.tsv	marker_rna	marker_RNA	6	37	37	0	cpm	CPM_no_feature_length_available	half_min_positive	2

@@ -1,0 +1,37 @@
+Condition	Comparison	Scope	First	Second	Shared	Same sign	Unsigned Jaccard	Signed Jaccard
+Influent	Joint vs MB	All	13481	2504	1314	1314	0.08956	0.08956
+Influent	Joint vs separate	Within	11527	11653	10723	10722	0.8608	0.86065
+Influent	Separate vs MB	Within	11653	2209	1131	1131	0.08884	0.08884
+Influent	Joint vs MB	Same marker	12	0	0	0	0.0	0.0
+Influent	Joint vs MB fixed penalty	All	13481	636	326	326	0.02364	0.02364
+Influent	Joint vs MB	DNA	11419	2195	1170	1170	0.09402	0.09402
+Influent	Joint vs separate	DNA	11419	11379	10624	10624	0.87268	0.87268
+Influent	Separate vs MB	DNA	11379	2195	1119	1119	0.08984	0.08984
+Influent	Joint vs separate fixed inputs	DNA	22300	22786	21501	21488	0.91164	0.91059
+Influent	Joint vs fixed separate	DNA	11419	22786	10533	10530	0.44496	0.44477
+Influent	Joint vs MB	RNA	108	14	8	8	0.07018	0.07018
+Influent	Joint vs separate	RNA	108	274	99	98	0.34982	0.34507
+Influent	Separate vs MB	RNA	274	14	12	12	0.04348	0.04348
+Influent	Joint vs separate fixed inputs	RNA	265	228	173	172	0.54063	0.53583
+Influent	Joint vs fixed separate	RNA	108	228	93	93	0.38272	0.38272
+Influent	Joint vs MB	DNA-RNA	1954	295	136	136	0.06436	0.06436
+Influent	DNA vs RNA markers	32	442	274	249	124	0.53319	0.20946
+Influent	Joint vs MB	Virus-other	1215	280	131	131	0.09604	0.09604
+Effluent	Joint vs MB	All	17965	2794	1327	1325	0.06829	0.06818
+Effluent	Joint vs separate	Within	16500	16098	14031	14005	0.7557	0.75324
+Effluent	Separate vs MB	Within	16098	2556	1258	1258	0.07232	0.07232
+Effluent	Joint vs MB	Same marker	7	0	0	0	0.0	0.0
+Effluent	Joint vs MB fixed penalty	All	17965	663	290	288	0.01581	0.0157
+Effluent	Joint vs MB	DNA	16307	2538	1264	1263	0.0719	0.07183
+Effluent	Joint vs separate	DNA	16307	15882	13949	13949	0.76475	0.76475
+Effluent	Separate vs MB	DNA	15882	2538	1244	1244	0.07243	0.07243
+Effluent	Joint vs separate fixed inputs	DNA	30590	29492	26578	26544	0.79328	0.79146
+Effluent	Joint vs fixed separate	DNA	16307	29492	14180	14167	0.44846	0.44787
+Effluent	Joint vs MB	RNA	193	18	7	6	0.03431	0.02927
+Effluent	Joint vs separate	RNA	193	216	82	56	0.25076	0.15864
+Effluent	Separate vs MB	RNA	216	18	14	14	0.06364	0.06364
+Effluent	Joint vs separate fixed inputs	RNA	235	294	149	104	0.39211	0.24471
+Effluent	Joint vs fixed separate	RNA	193	294	128	82	0.35655	0.20247
+Effluent	Joint vs MB	DNA-RNA	1465	238	56	56	0.034	0.034
+Effluent	DNA vs RNA markers	34	224	216	86	60	0.24294	0.15789
+Effluent	Joint vs MB	Virus-other	1739	248	103	103	0.05467	0.05467

@@ -1,0 +1,10 @@
+library(ape)
+root <- "data/trees"
+d <- read.delim(file.path(root,"viral/final_88_vOTU_AA5_jaccard_distance_matrix.tsv"),check.names=FALSE,row.names=1)
+stopifnot(identical(rownames(d),colnames(d)), nrow(d)==88, isSymmetric(as.matrix(d)))
+tree <- ladderize(bionj(as.dist(as.matrix(d))), right=FALSE)
+dir.create("build/trees",recursive=TRUE,showWarnings=FALSE)
+write.tree(tree,"build/trees/bionj.nwk")
+archived <- read.tree(file.path(root,"final_88_vOTU_AA5_BIONJ_unrooted.nwk"))
+stopifnot(isTRUE(all.equal.phylo(tree,archived,use.edge.length=FALSE)))
+message("Topology matches the 88-tip unrooted archive.")

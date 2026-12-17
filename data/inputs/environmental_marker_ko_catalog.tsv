@@ -1,0 +1,56 @@
+marker_id	ko_id	cycle	process	direction	default_include	rationale	note
+cbbL	K01601	carbon	Calvin-Benson-Bassham carbon fixation	fixation	yes	Diagnostic RuBisCO large subunit for autotrophic CO2 fixation.	Conservative carbon fixation marker.
+cbbM	K01602	carbon	Calvin-Benson-Bassham carbon fixation	fixation	yes	Alternative RuBisCO large subunit associated with autotrophic CO2 fixation.	Conservative carbon fixation marker.
+mcrA	K00399	carbon	Methanogenesis / anaerobic methane oxidation	methane	yes	Key environmental marker for methanogenesis and reverse methanogenesis.	Interpret direction with community context.
+mcrB	K00401	carbon	Methanogenesis / anaerobic methane oxidation	methane	yes	Companion methanogenesis marker subunit.	Interpret direction with community context.
+mcrG	K00402	carbon	Methanogenesis / anaerobic methane oxidation	methane	yes	Companion methanogenesis marker subunit.	Interpret direction with community context.
+pmoA	K10944	carbon	Aerobic methane oxidation	methane_oxidation	no	Particulate methane monooxygenase alpha subunit shares KO space with ammonia monooxygenase.	Exclude by default unless resolved with operon/genome context.
+pmoB	K10945	carbon	Aerobic methane oxidation	methane_oxidation	no	Particulate methane monooxygenase beta subunit shares KO space with ammonia monooxygenase.	Exclude by default unless resolved with operon/genome context.
+pmoC	K10946	carbon	Aerobic methane oxidation	methane_oxidation	no	Particulate methane monooxygenase gamma subunit shares KO space with ammonia monooxygenase.	Exclude by default unless resolved with operon/genome context.
+mmoX	K16157	carbon	Aerobic methane oxidation	methane_oxidation	yes	Soluble methane monooxygenase alpha chain.	Avoids generic carbon metabolism.
+mmoY	K16158	carbon	Aerobic methane oxidation	methane_oxidation	yes	Soluble methane monooxygenase beta chain.	Avoids generic carbon metabolism.
+mmoZ	K16159	carbon	Aerobic methane oxidation	methane_oxidation	yes	Soluble methane monooxygenase gamma chain.	Avoids generic carbon metabolism.
+acsB	K00194	carbon	Wood-Ljungdahl carbon fixation	fixation	yes	Acetyl-CoA synthase beta subunit, diagnostic for the Wood-Ljungdahl pathway.	Keep interpretation conservative.
+nifH	K02588	nitrogen	Nitrogen fixation	fixation	yes	Canonical nitrogenase iron protein marker.	Environmental nitrogen fixation marker.
+nifD	K02586	nitrogen	Nitrogen fixation	fixation	yes	Canonical nitrogenase alpha subunit.	Environmental nitrogen fixation marker.
+nifK	K02591	nitrogen	Nitrogen fixation	fixation	yes	Canonical nitrogenase beta subunit.	Environmental nitrogen fixation marker.
+amoA	K10944	nitrogen	Ammonia oxidation	nitrification	no	Ammonia monooxygenase alpha subunit shares KO space with particulate methane monooxygenase.	Exclude by default unless resolved with operon/genome context.
+amoB	K10945	nitrogen	Ammonia oxidation	nitrification	no	Ammonia monooxygenase beta subunit shares KO space with particulate methane monooxygenase.	Exclude by default unless resolved with operon/genome context.
+amoC	K10946	nitrogen	Ammonia oxidation	nitrification	no	Ammonia monooxygenase gamma subunit shares KO space with particulate methane monooxygenase.	Exclude by default unless resolved with operon/genome context.
+hao	K10535	nitrogen	Ammonia oxidation	nitrification	yes	Hydroxylamine dehydrogenase.	Nitrification marker.
+nxrA	K00370	nitrogen	Nitrite oxidation	nitrification	no	Nitrite oxidoreductase alpha subunit shares KO space with respiratory nitrate reductase.	Exclude by default unless resolved with operon/genome context.
+nxrB	K00371	nitrogen	Nitrite oxidation	nitrification	no	Nitrite oxidoreductase beta subunit shares KO space with respiratory nitrate reductase.	Exclude by default unless resolved with operon/genome context.
+narG	K00370	nitrogen	Nitrate reduction	denitrification	no	Membrane nitrate reductase alpha subunit shares KO space with nitrite oxidoreductase.	Exclude by default unless resolved with operon/genome context.
+narH	K00371	nitrogen	Nitrate reduction	denitrification	no	Membrane nitrate reductase beta subunit shares KO space with nitrite oxidoreductase.	Exclude by default unless resolved with operon/genome context.
+narI	K00374	nitrogen	Nitrate reduction	denitrification	no	Respiratory nitrate reductase gamma subunit is not sufficiently diagnostic on its own.	Exclude by default unless recovered with the full nar operon.
+napA	K02567	nitrogen	Periplasmic nitrate reduction	denitrification	yes	Periplasmic nitrate reductase catalytic subunit.	Denitrification marker.
+napB	K02568	nitrogen	Periplasmic nitrate reduction	denitrification	yes	Periplasmic nitrate reductase small subunit.	Denitrification marker.
+nirK	K00368	nitrogen	Nitrite reduction to nitric oxide	denitrification	yes	Copper-containing nitrite reductase.	Denitrification marker.
+nirS	K15864	nitrogen	Nitrite reduction to nitric oxide	denitrification	yes	Cytochrome cd1 nitrite reductase.	Denitrification marker.
+norB	K04561	nitrogen	Nitric oxide reduction	denitrification	yes	Nitric oxide reductase subunit B.	Denitrification marker.
+norC	K02305	nitrogen	Nitric oxide reduction	denitrification	yes	Nitric oxide reductase cytochrome c subunit.	Denitrification marker.
+nosZ	K00376	nitrogen	Nitrous oxide reduction	denitrification	yes	Nitrous-oxide reductase.	Terminal denitrification marker.
+nrfA	K03385	nitrogen	Dissimilatory nitrite reduction to ammonium	DNRA	yes	Cytochrome c nitrite reductase.	DNRA marker.
+nrfH	K15876	nitrogen	Dissimilatory nitrite reduction to ammonium	DNRA	yes	Electron transfer subunit associated with NrfA.	DNRA marker.
+hzsA	K20932	nitrogen	Anammox	anammox	yes	Hydrazine synthase subunit A.	Anammox marker.
+hzsB	K20933	nitrogen	Anammox	anammox	yes	Hydrazine synthase subunit B.	Anammox marker.
+hzsC	K20934	nitrogen	Anammox	anammox	yes	Hydrazine synthase subunit C.	Anammox marker.
+hdh	K20935	nitrogen	Anammox	anammox	yes	Hydrazine dehydrogenase.	Anammox marker.
+sat	K00958	sulfur	Sulfate activation	sulfate_reduction	yes	Sulfate adenylyltransferase required in dissimilatory sulfate reduction/oxidation.	Interpret with downstream markers.
+aprA	K00394	sulfur	APS reduction/oxidation	sulfate_reduction_or_oxidation	yes	Adenylylsulfate reductase alpha subunit.	Common environmental sulfur cycling marker.
+aprB	K00395	sulfur	APS reduction/oxidation	sulfate_reduction_or_oxidation	yes	Adenylylsulfate reductase beta subunit.	Common environmental sulfur cycling marker.
+dsrA	K11180	sulfur	Dissimilatory sulfite reduction / sulfur oxidation	sulfate_reduction_or_oxidation	yes	Dissimilatory sulfite reductase alpha subunit.	Direction depends on genomic context.
+dsrB	K11181	sulfur	Dissimilatory sulfite reduction / sulfur oxidation	sulfate_reduction_or_oxidation	yes	Dissimilatory sulfite reductase beta subunit.	Direction depends on genomic context.
+soxA	K17222	sulfur	Thiosulfate oxidation	sulfur_oxidation	yes	SoxAX sulfur oxidation complex subunit.	Sulfur oxidation marker.
+soxB	K17224	sulfur	Thiosulfate oxidation	sulfur_oxidation	yes	Sulfate thiohydrolase of the Sox pathway.	Sulfur oxidation marker.
+soxX	K17225	sulfur	Thiosulfate oxidation	sulfur_oxidation	yes	SoxX cytochrome component.	Sulfur oxidation marker.
+soxY	K17226	sulfur	Thiosulfate oxidation	sulfur_oxidation	yes	SoxY sulfur carrier protein.	Sulfur oxidation marker.
+soxZ	K17227	sulfur	Thiosulfate oxidation	sulfur_oxidation	yes	SoxZ sulfur carrier protein.	Sulfur oxidation marker.
+sqr	K17218	sulfur	Sulfide oxidation	sulfur_oxidation	yes	Sulfide:quinone oxidoreductase.	Sulfide oxidation marker.
+phsA	K08352	sulfur	Thiosulfate / polysulfide reduction	sulfur_reduction	no	Thiosulfate reductase catalytic subunit shares KO space with polysulfide reductase.	Exclude by default unless resolved with operon/genome context.
+psrA	K08352	sulfur	Polysulfide reduction	sulfur_reduction	no	Polysulfide reductase catalytic subunit shares KO space with thiosulfate reductase.	Exclude by default unless resolved with operon/genome context.
+phoD	K01113	phosphorus	Organic phosphorus mineralization	phosphorus_scavenging	yes	Alkaline phosphatase PhoD; widely used environmental P acquisition marker.	Preferred over transport genes.
+phoX	K07048	phosphorus	Organic phosphorus mineralization	phosphorus_scavenging	yes	Ca-dependent alkaline phosphatase PhoX.	Environmental P acquisition marker.
+phoA	K01077	phosphorus	Organic phosphorus mineralization	phosphorus_scavenging	yes	Classical alkaline phosphatase PhoA.	Environmental P acquisition marker.
+phnJ	K06163	phosphorus	Phosphonate utilization	phosphonate_degradation	yes	C-P lyase PhnJ, diagnostic for phosphonate cleavage.	Environmental phosphonate marker.
+ptxD	K00117	phosphorus	Phosphite oxidation	phosphite_oxidation	yes	Phosphite dehydrogenase.	Conservative reduced-P oxidation marker.

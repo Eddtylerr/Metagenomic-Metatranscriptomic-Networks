@@ -1,0 +1,9 @@
+*.tsv -text
+*.gexf -text
+*.nwk -text
+*.svg -text
+*.gz binary
+*.xlsx binary
+*.png binary
+*.py text eol=lf
+*.R text eol=lf

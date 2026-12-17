@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+<graph mode="static" defaultedgetype="undirected">
+<attributes class="node"><attribute id="c" title="node_class" type="string"/></attributes>
+<attributes class="edge"><attribute id="s" title="sign" type="string"/></attributes>
+<nodes>
+<node id="a" label="Taxon A"><attvalues><attvalue for="c" value="bacteria"/></attvalues><viz:position x="-50" y="0" z="0"/></node>
+<node id="b" label="Population B"><attvalues><attvalue for="c" value="virus"/></attvalues><viz:position x="50" y="0" z="0"/></node>
+<node id="c" label="Marker C"><attvalues><attvalue for="c" value="marker_RNA"/></attvalues><viz:position x="0" y="65" z="0"/></node>
+</nodes>
+<edges>
+<edge id="0" source="a" target="b"><attvalues><attvalue for="s" value="positive"/></attvalues></edge>
+<edge id="1" source="a" target="c"><attvalues><attvalue for="s" value="negative"/></attvalues></edge>
+</edges></graph></gexf>

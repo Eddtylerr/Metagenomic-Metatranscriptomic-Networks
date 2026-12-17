@@ -1,0 +1,195 @@
+Panel	Tree_ID	Label	Original_ID_or_RefSeq_name	Coassembly	Influent_network	Effluent_network
+A_overview	IN__k141_1126672	Caudoviricetes | k141_1126672	Influent|k141_1126672	Influent	False	False
+A_overview	IN__k141_1352569	Autographiviridae | k141_1352569	Influent|k141_1352569	Influent	False	False
+A_overview	IN__k141_908880	Caudoviricetes | k141_908880	Influent|k141_908880	Influent	False	False
+A_overview	EF__k141_497856	Caudoviricetes | k141_497856	Effluent|k141_497856	Effluent	False	False
+A_overview	IN__k141_161544	Caudoviricetes | k141_161544	Influent|k141_161544	Influent	True	False
+A_overview	IN__k141_1402256	Caudoviricetes | k141_1402256	Influent|k141_1402256	Influent	True	False
+A_overview	IN__k141_682522	Megaviricetes | k141_682522	Influent|k141_682522	Influent	False	False
+A_overview	IN__k141_547289	Megaviricetes | k141_547289	Influent|k141_547289	Influent	False	False
+A_overview	IN__k141_321341	Caudoviricetes | k141_321341	Influent|k141_321341	Influent	False	False
+A_overview	EF__k141_1666198	Caudoviricetes | k141_1666198	Effluent|k141_1666198	Effluent	False	True
+A_overview	IN__k141_1362549	Caudoviricetes | k141_1362549	Influent|k141_1362549	Influent	False	False
+A_overview	EF__k141_1741510	Caudoviricetes | k141_1741510	Effluent|k141_1741510	Effluent	False	True
+A_overview	EF__k141_345650	Caudoviricetes | k141_345650	Effluent|k141_345650	Effluent	False	False
+A_overview	IN__k141_1013132	Caudoviricetes | k141_1013132	Influent|k141_1013132	Influent	False	False
+A_overview	IN__k141_1021733__provirus_21645_54358	Caudoviricetes | k141_1021733†	Influent|k141_1021733|provirus_21645_54358	Influent	False	False
+A_overview	IN__k141_469778__provirus_2_64965	Caudoviricetes | k141_469778†	Influent|k141_469778|provirus_2_64965	Influent	False	False
+A_overview	IN__k141_27916__provirus_5931_32512	Caudoviricetes | k141_27916†	Influent|k141_27916|provirus_5931_32512	Influent	False	False
+A_overview	EF__k141_593958	Caudoviricetes | k141_593958	Effluent|k141_593958	Effluent	False	True
+A_overview	IN__k141_1592938	Rountreeviridae | k141_1592938	Influent|k141_1592938	Influent	False	False
+A_overview	IN__k141_214568	Caudoviricetes | k141_214568	Influent|k141_214568	Influent	False	False
+A_overview	IN__k141_760001	Caudoviricetes | k141_760001	Influent|k141_760001	Influent	True	False
+A_overview	IN__k141_169579	Caudoviricetes | k141_169579	Influent|k141_169579	Influent	False	False
+A_overview	IN__k141_925872	Caudoviricetes | k141_925872	Influent|k141_925872	Influent	True	False
+A_overview	IN__k141_2181933	Caudoviricetes | k141_2181933	Influent|k141_2181933	Influent	True	False
+A_overview	EF__k141_1075082	Caudoviricetes | k141_1075082	Effluent|k141_1075082	Effluent	False	False
+A_overview	IN__k141_45555	Caudoviricetes | k141_45555	Influent|k141_45555	Influent	False	False
+A_overview	IN__k141_1780902__provirus_2_19878	Caudoviricetes | k141_1780902†	Influent|k141_1780902|provirus_2_19878	Influent	False	False
+A_overview	IN__k141_595731	Microviridae | k141_595731	Influent|k141_595731	Influent	False	False
+A_overview	EF__k141_2003797	Microviridae | k141_2003797	Effluent|k141_2003797	Effluent	False	False
+A_overview	IN__k141_2380119	Microviridae | k141_2380119	Influent|k141_2380119	Influent	False	False
+A_overview	EF__k141_2302708	Microviridae | k141_2302708	Effluent|k141_2302708	Effluent	False	False
+A_overview	EF__k141_99883	Inoviridae | k141_99883	Effluent|k141_99883	Effluent	False	True
+A_overview	EF__k141_1224292	Unclassified | k141_1224292	Effluent|k141_1224292	Effluent	False	False
+A_overview	IN__k141_2380064	Nanoviridae | k141_2380064	Influent|k141_2380064	Influent	False	False
+A_overview	EF__k141_2272821	Cressdnaviricota | k141_2272821	Effluent|k141_2272821	Effluent	False	False
+A_overview	IN__k141_693359	Unclassified | k141_693359	Influent|k141_693359	Influent	False	False
+A_overview	IN__k141_580461	Unclassified | k141_580461	Influent|k141_580461	Influent	False	False
+A_overview	IN__k141_2253522	Unclassified | k141_2253522	Influent|k141_2253522	Influent	False	False
+A_overview	EF__k141_1079738	Caudoviricetes | k141_1079738	Effluent|k141_1079738	Effluent	False	True
+A_overview	IN__k141_613936	Caudoviricetes | k141_613936	Influent|k141_613936	Influent	False	False
+A_overview	IN__k141_1938321	Caudoviricetes | k141_1938321	Influent|k141_1938321	Influent	True	False
+A_overview	IN__k141_1581742	Caudoviricetes | k141_1581742	Influent|k141_1581742	Influent	False	False
+A_overview	IN__k141_1594059	Schitoviridae | k141_1594059	Influent|k141_1594059	Influent	False	False
+A_overview	EF__k141_1732371	Schitoviridae | k141_1732371	Effluent|k141_1732371	Effluent	False	True
+A_overview	IN__k141_2347319	Caudoviricetes | k141_2347319	Influent|k141_2347319	Influent	False	False
+A_overview	IN__k141_2144378	Caudoviricetes | k141_2144378	Influent|k141_2144378	Influent	False	False
+A_overview	IN__k141_2380021	Caudoviricetes | k141_2380021	Influent|k141_2380021	Influent	False	False
+A_overview	EF__k141_1960471	Caudoviricetes | k141_1960471	Effluent|k141_1960471	Effluent	False	False
+A_overview	EF__k141_1657561	Caudoviricetes | k141_1657561	Effluent|k141_1657561	Effluent	False	True
+A_overview	IN__k141_1705675	Caudoviricetes | k141_1705675	Influent|k141_1705675	Influent	False	False
+A_overview	EF__k141_571090	Caudoviricetes | k141_571090	Effluent|k141_571090	Effluent	False	True
+A_overview	EF__k141_2302524	Caudoviricetes | k141_2302524	Effluent|k141_2302524	Effluent	False	True
+A_overview	IN__k141_1869131	Caudoviricetes | k141_1869131	Influent|k141_1869131	Influent	False	False
+A_overview	EF__k141_1240454	Caudoviricetes | k141_1240454	Effluent|k141_1240454	Effluent	False	True
+A_overview	EF__k141_1224965	Caudoviricetes | k141_1224965	Effluent|k141_1224965	Effluent	False	True
+A_overview	IN__k141_1716157	Caudoviricetes | k141_1716157	Influent|k141_1716157	Influent	False	False
+A_overview	IN__k141_934432	Caudoviricetes | k141_934432	Influent|k141_934432	Influent	False	False
+A_overview	IN__k141_15849	Caudoviricetes | k141_15849	Influent|k141_15849	Influent	False	False
+A_overview	IN__k141_1194906	Caudoviricetes | k141_1194906	Influent|k141_1194906	Influent	False	False
+A_overview	IN__k141_155317	Crassvirales | k141_155317	Influent|k141_155317	Influent	False	False
+A_overview	IN__k141_1643359	Crassvirales | k141_1643359	Influent|k141_1643359	Influent	False	False
+A_overview	EF__k141_1929441	Caudoviricetes | k141_1929441	Effluent|k141_1929441	Effluent	False	False
+A_overview	IN__k141_984602	Zobellviridae | k141_984602	Influent|k141_984602	Influent	False	False
+A_overview	IN__k141_1235557	Caudoviricetes | k141_1235557	Influent|k141_1235557	Influent	False	False
+A_overview	IN__k141_776542	Caudoviricetes | k141_776542	Influent|k141_776542	Influent	False	False
+A_overview	IN__k141_2380048	Caudoviricetes | k141_2380048	Influent|k141_2380048	Influent	False	False
+A_overview	IN__k141_1393577	Autographiviridae | k141_1393577	Influent|k141_1393577	Influent	False	False
+A_overview	IN__k141_1098600	Autographiviridae | k141_1098600	Influent|k141_1098600	Influent	False	False
+A_overview	IN__k141_561271	Fredfastierviridae | k141_561271	Influent|k141_561271	Both	True	True
+A_overview	IN__k141_2294085	Fredfastierviridae | k141_2294085	Influent|k141_2294085	Influent	False	False
+A_overview	IN__k141_2379986	Caudoviricetes | k141_2379986	Influent|k141_2379986	Both	True	True
+A_overview	EF__k141_2302789	Caudoviricetes | k141_2302789	Effluent|k141_2302789	Effluent	False	True
+A_overview	EF__k141_1873400	Caudoviricetes | k141_1873400	Effluent|k141_1873400	Effluent	False	True
+A_overview	IN__k141_3282	Caudoviricetes | k141_3282	Influent|k141_3282	Influent	True	False
+A_overview	IN__k141_2379978	Caudoviricetes | k141_2379978	Influent|k141_2379978	Both	True	True
+A_overview	EF__k141_1816509	Caudoviricetes | k141_1816509	Effluent|k141_1816509	Effluent	False	False
+A_overview	IN__k141_2359632	Caudoviricetes | k141_2359632	Influent|k141_2359632	Both	True	False
+A_overview	IN__k141_8232	Caudoviricetes | k141_8232	Influent|k141_8232	Influent	False	False
+A_overview	IN__k141_2380014	Caudoviricetes | k141_2380014	Influent|k141_2380014	Influent	False	False
+A_overview	IN__k141_2379976	Caudoviricetes | k141_2379976	Influent|k141_2379976	Influent	False	False
+A_overview	IN__k141_320797	Caudoviricetes | k141_320797	Influent|k141_320797	Influent	True	False
+A_overview	EF__k141_1377561	Stanwilliamsviridae | k141_1377561	Effluent|k141_1377561	Both	True	True
+A_overview	IN__k141_2328831	Caudoviricetes | k141_2328831	Influent|k141_2328831	Influent	False	False
+A_overview	EF__k141_1830028	Caudoviricetes | k141_1830028	Effluent|k141_1830028	Effluent	False	True
+A_overview	IN__k141_2372368	Caudoviricetes | k141_2372368	Influent|k141_2372368	Influent	False	False
+A_overview	EF__k141_1317935	Caudoviricetes | k141_1317935	Effluent|k141_1317935	Effluent	False	True
+A_overview	EF__k141_693051	Caudoviricetes | k141_693051	Effluent|k141_693051	Effluent	False	False
+A_overview	EF__k141_305711	Caudoviricetes | k141_305711	Effluent|k141_305711	Effluent	False	False
+B_Caudoviricetes	IN__k141_925872	Caudoviricetes | k141_925872	Influent|k141_925872	Influent	True	False
+B_Caudoviricetes	IN__k141_2181933	Caudoviricetes | k141_2181933	Influent|k141_2181933	Influent	True	False
+B_Caudoviricetes	IN__k141_169579	Caudoviricetes | k141_169579	Influent|k141_169579	Influent	False	False
+B_Caudoviricetes	REF__NC_048862.1	NC_048862.1	NC_048862.1 Salmonella phage astrithr, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_760001	Caudoviricetes | k141_760001	Influent|k141_760001	Influent	True	False
+B_Caudoviricetes	REF__NC_049976.1	NC_049976.1	NC_049976.1 Bacillus phage Nf, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_2144378	Caudoviricetes | k141_2144378	Influent|k141_2144378	Influent	False	False
+B_Caudoviricetes	IN__k141_1021733__provirus_21645_54358	Caudoviricetes | k141_1021733†	Influent|k141_1021733|provirus_21645_54358	Influent	False	False
+B_Caudoviricetes	REF__NC_010393.1	NC_010393.1	Salmonella typhimurium phage Gifsy-1	Reference	NA	NA
+B_Caudoviricetes	IN__k141_8232	Caudoviricetes | k141_8232	Influent|k141_8232	Influent	False	False
+B_Caudoviricetes	REF__NC_041876.1	NC_041876.1	NC_041876.1 Arthrobacter phage Galaxy, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1013132	Caudoviricetes | k141_1013132	Influent|k141_1013132	Influent	False	False
+B_Caudoviricetes	REF__NC_027378.1	NC_027378.1	NC_027378.1 Escherichia phage Seurat, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_2380014	Caudoviricetes | k141_2380014	Influent|k141_2380014	Influent	False	False
+B_Caudoviricetes	REF__NC_007024.1	NC_007024.1	NC_007024.1 Xanthomonas phage Xp15, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1402256	Caudoviricetes | k141_1402256	Influent|k141_1402256	Influent	True	False
+B_Caudoviricetes	REF__NC_029065.1	NC_029065.1	NC_029065.1 Pseudomonas phage VCM genome assembly VCM, chromosome : 1	Reference	NA	NA
+B_Caudoviricetes	IN__k141_45555	Caudoviricetes | k141_45555	Influent|k141_45555	Influent	False	False
+B_Caudoviricetes	REF__NC_074642.1	NC_074642.1	NC_074642.1 Methanoculleus virus L4768, complete genome	Reference	NA	NA
+B_Caudoviricetes	EF__k141_693051	Caudoviricetes | k141_693051	Effluent|k141_693051	Effluent	False	False
+B_Caudoviricetes	REF__NC_054978.1	NC_054978.1	NC_054978.1 Staphylococcus phage TEM126, complete sequence	Reference	NA	NA
+B_Caudoviricetes	REF__NC_007049.1	NC_007049.1	NC_007049.1 Staphylococcus phage 53, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_021801.1	NC_021801.1	NC_021801.1 Staphylococcus phage SA12, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_028913.1	NC_028913.1	NC_028913.1 Staphylococcus phage phinm2, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_054977.1	NC_054977.1	NC_054977.1 Staphylococcus phage SP5, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_008583.1	NC_008583.1	NC_008583.1 Staphylococcus phage phinm1, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_009526.1	NC_009526.1	NC_009526.1 Staphylococcus phage 80alpha, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_019924.1	NC_019924.1	NC_019924.1 Clostridium phage phi8074-B1, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_028991.1	NC_028991.1	NC_028991.1 Clostridium phage phiCT453A, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_018264.1	NC_018264.1	NC_018264.1 Thermoanaerobacterium phage THSA-485A, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_028886.1	NC_028886.1	NC_028886.1 Bacillus phage phi4B1, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1780902__provirus_2_19878	Caudoviricetes | k141_1780902†	Influent|k141_1780902|provirus_2_19878	Influent	False	False
+B_Caudoviricetes	REF__NC_019418.1	NC_019418.1	NC_019418.1 Streptococcus phage phiNJ2, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1126672	Caudoviricetes | k141_1126672	Influent|k141_1126672	Influent	False	False
+B_Caudoviricetes	REF__NC_028853.1	NC_028853.1	NC_028853.1 Mannheimia phage vB_MhS_535AP2, complete genome	Reference	NA	NA
+B_Caudoviricetes	EF__k141_1816509	Caudoviricetes | k141_1816509	Effluent|k141_1816509	Effluent	False	False
+B_Caudoviricetes	REF__NC_019525.1	NC_019525.1	NC_019525.1 Bdellovibrio phage phi1422, complete genome	Reference	NA	NA
+B_Caudoviricetes	EF__k141_1240454	Caudoviricetes | k141_1240454	Effluent|k141_1240454	Effluent	False	True
+B_Caudoviricetes	REF__NC_070979.1	NC_070979.1	NC_070979.1 Escherichia phage EP335, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_2379976	Caudoviricetes | k141_2379976	Influent|k141_2379976	Influent	False	False
+B_Caudoviricetes	REF__NC_022915.1	NC_022915.1	NC_022915.1 Ralstonia phage RSK1 DNA, complete genome	Reference	NA	NA
+B_Caudoviricetes	EF__k141_1224965	Caudoviricetes | k141_1224965	Effluent|k141_1224965	Effluent	False	True
+B_Caudoviricetes	REF__NC_048733.1	NC_048733.1	NC_048733.1 Microbacterium phage Burro, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_3282	Caudoviricetes | k141_3282	Influent|k141_3282	Influent	True	False
+B_Caudoviricetes	REF__NC_073067.1	NC_073067.1	NC_073067.1 Escherichia phage PaulFeyerabend, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_2380048	Caudoviricetes | k141_2380048	Influent|k141_2380048	Influent	False	False
+B_Caudoviricetes	EF__k141_1732371	Schitoviridae | k141_1732371	Effluent|k141_1732371	Effluent	False	True
+B_Caudoviricetes	REF__NC_048653.1	NC_048653.1	NC_048653.1 Pectobacterium phage vB_PatP_CB1, complete genome	Reference	NA	NA
+B_Caudoviricetes	REF__NC_021782.1	NC_021782.1	NC_021782.1 Salmonella phage FSL SP-076, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1594059	Schitoviridae | k141_1594059	Influent|k141_1594059	Influent	False	False
+B_Caudoviricetes	REF__NC_055711.1	NC_055711.1	NC_055711.1 Pseudomonas phage PaMx41, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_2294085	Fredfastierviridae | k141_2294085	Influent|k141_2294085	Influent	False	False
+B_Caudoviricetes	REF__NC_022917.1	NC_022917.1	NC_022917.1 Ralstonia phage RSB3 DNA, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1352569	Autographiviridae | k141_1352569	Influent|k141_1352569	Influent	False	False
+B_Caudoviricetes	REF__NC_015208.1	NC_015208.1	NC_015208.1 Pseudomonas phage phi15, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1098600	Autographiviridae | k141_1098600	Influent|k141_1098600	Influent	False	False
+B_Caudoviricetes	REF__NC_023694.1	NC_023694.1	NC_023694.1 Rhodococcus phage ReqiPoco6, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1869131	Caudoviricetes | k141_1869131	Influent|k141_1869131	Influent	False	False
+B_Caudoviricetes	REF__NC_055035.1	NC_055035.1	NC_055035.1 Fusobacterium phage Fnu1, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_15849	Caudoviricetes | k141_15849	Influent|k141_15849	Influent	False	False
+B_Caudoviricetes	REF__NC_050154.1	NC_050154.1	NC_050154.1 Escherichia phage D6, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1705675	Caudoviricetes | k141_1705675	Influent|k141_1705675	Influent	False	False
+B_Caudoviricetes	REF__NC_070881.1	NC_070881.1	NC_070881.1 Pseudomonas phage UFJF_PfDIW6, complete genome	Reference	NA	NA
+B_Caudoviricetes	IN__k141_1235557	Caudoviricetes | k141_1235557	Influent|k141_1235557	Influent	False	False
+B_Caudoviricetes	REF__NC_042011.1	NC_042011.1	NC_042011.1 Streptomyces phage Peebs, complete genome	Reference	NA	NA
+B_Caudoviricetes	EF__k141_1377561	Stanwilliamsviridae | k141_1377561	Effluent|k141_1377561	Both	True	True
+B_Caudoviricetes	IN__k141_2328831	Caudoviricetes | k141_2328831	Influent|k141_2328831	Influent	False	False
+B_Caudoviricetes	EF__k141_2302789	Caudoviricetes | k141_2302789	Effluent|k141_2302789	Effluent	False	True
+C_Microviridae	REF__NC_027636.1	NC_027636.1	NC_027636.1 Gokushovirinae Bog5712_52, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_027645.1	NC_027645.1	NC_027645.1 Gokushovirinae Fen7875_21, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_028994.1	NC_028994.1	NC_028994.1 Gokushovirinae GNX3R, complete sequence	Reference	NA	NA
+C_Microviridae	REF__NC_028993.1	NC_028993.1	NC_028993.1 Gokushovirinae GAIR4, complete sequence	Reference	NA	NA
+C_Microviridae	REF__NC_027637.1	NC_027637.1	NC_027637.1 Gokushovirinae Bog8989_22, complete genome	Reference	NA	NA
+C_Microviridae	IN__k141_2380119	Microviridae | k141_2380119	Influent|k141_2380119	Influent	False	False
+C_Microviridae	EF__k141_2302708	Microviridae | k141_2302708	Effluent|k141_2302708	Effluent	False	False
+C_Microviridae	REF__NC_022790.1	NC_022790.1	NC_022790.1 Marine gokushovirus isolate GOM, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_027642.1	NC_027642.1	NC_027642.1 Gokushovirinae Fen672_31, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_027633.1	NC_027633.1	NC_027633.1 Gokushovirinae Bog1183_53, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_001998.1	NC_001998.1	NC_001998.1 Guinea pig Chlamydia phage, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_002180.1	NC_002180.1	NC_002180.1 Chlamydia phage phiCPAR39, complete sequence	Reference	NA	NA
+C_Microviridae	REF__NC_007461.1	NC_007461.1	NC_007461.1 Chlamydia phage 4, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_002194.1	NC_002194.1	NC_002194.1 Chlamydia phage Chp2, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_048874.1	NC_048874.1	NC_048874.1 Escherichia phage EC6098, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_030472.1	NC_030472.1	NC_030472.1 Chimpanzee faeces associated microphage 1 isolate CPNG_29298, complete genome	Reference	NA	NA
+C_Microviridae	EF__k141_2003797	Microviridae | k141_2003797	Effluent|k141_2003797	Effluent	False	False
+C_Microviridae	REF__NC_002643.1	NC_002643.1	NC_002643.1 Bdellovibrio phage phiMH2K, complete genome	Reference	NA	NA
+C_Microviridae	REF__NC_040349.1	NC_040349.1	NC_040349.1 Alces alces faeces associated microvirus MP21 4718, complete genome	Reference	NA	NA
+C_Microviridae	IN__k141_595731	Microviridae | k141_595731	Influent|k141_595731	Influent	False	False
+D_Crassvirales	REF__NC_067215.1	NC_067215.1	NC_067215.1 Uncultured phage cr29_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055899.1	NC_055899.1	NC_055899.1 CrAssphage cr124_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055895.1	NC_055895.1	NC_055895.1 CrAssphage cr7_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055901.1	NC_055901.1	NC_055901.1 CrAssphage cr130_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055903.1	NC_055903.1	NC_055903.1 CrAssphage cr272_1, complete genome	Reference	NA	NA
+D_Crassvirales	IN__k141_1643359	Crassvirales | k141_1643359	Influent|k141_1643359	Influent	False	False
+D_Crassvirales	REF__NC_055875.1	NC_055875.1	NC_055875.1 CrAssphage cr10_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_062772.1	NC_062772.1	NC_062772.1 Uncultured phage cr77_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_062765.1	NC_062765.1	NC_062765.1 Uncultured phage cr30_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055898.1	NC_055898.1	NC_055898.1 CrAssphage cr115_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_062768.1	NC_062768.1	NC_062768.1 Uncultured phage cr151_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055884.1	NC_055884.1	NC_055884.1 CrAssphage cr126_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055832.1	NC_055832.1	NC_055832.1 Bacteroides phage DAC15, complete genome	Reference	NA	NA
+D_Crassvirales	IN__k141_155317	Crassvirales | k141_155317	Influent|k141_155317	Influent	False	False
+D_Crassvirales	REF__NC_049977.1	NC_049977.1	NC_049977.1 Bacteroides phage crAss001, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_062775.1	NC_062775.1	NC_062775.1 Uncultured phage cr18_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055871.1	NC_055871.1	NC_055871.1 CrAssphage cr106_1, complete genome	Reference	NA	NA
+D_Crassvirales	REF__NC_055881.1	NC_055881.1	NC_055881.1 CrAssphage cr112_1, complete genome	Reference	NA	NA

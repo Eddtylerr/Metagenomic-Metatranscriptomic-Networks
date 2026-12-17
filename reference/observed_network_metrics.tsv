@@ -1,0 +1,3 @@
+null_type	nodes	edges	density	modularity	modules	assortativity_node_class	positive_percent	mean_degree	max_betweenness	network
+observed	328	17965	0.334992914149325	0.42850606712215	3	0.0524453118638553	84.0022265516282	109.542682926829	0.269998911973896	effluent__complete_integrated_with_virus
+observed	268	13481	0.376795796299402	0.377618962865308	3	0.0320516619425354	78.5179141013278	100.60447761194	0.230080202100252	influent__complete_integrated_with_virus
